@@ -1,5 +1,9 @@
+### Archived due to lack of interest in 2b2t. Feel free to fork. I might resume work if I ever rejoin 2b2t.
+
 # oma (Olrite's Meteor Addon)
 A 2b2t Meteor Client addon mainly for basehunting and quality of life improvements.
+
+
 
 ## Supported Minecraft versions
 | Branch           | Minecraft   | Meteor Client                                                        |
